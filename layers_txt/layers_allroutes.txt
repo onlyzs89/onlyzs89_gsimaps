@@ -8,6 +8,12 @@
       "entries": [
         {
           "type": "Layer",
+          "id": "202611",
+          "title": "11月",
+          "url": "./geojson/2026/11.geojson"
+        },
+        {
+          "type": "Layer",
           "id": "202610",
           "title": "10月",
           "url": "./geojson/2026/10.geojson"
